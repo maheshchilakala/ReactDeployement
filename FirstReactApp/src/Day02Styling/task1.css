@@ -1,0 +1,52 @@
+#parent {
+  text-align: center;
+  width: 430px;
+  height: 600px;
+  margin: 0 auto;
+  border: 2px solid;
+  border-radius: 20px;
+  background-image: url(https://tse1.mm.bing.net/th/id/OIP.EqkzDRnHXoj6vYD5ldwkdgHaLH?pid=Api&P=0&h=180);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#one {
+  color: #fffe;
+  background-image:
+    url("https://tse2.mm.bing.net/th/id/OIP.iblJULkU-XpMSDHc0QRNzAHaEK?pid=Api&P=0&h=180");
+  padding: 1px;
+   background-size: cover; 
+   border-radius: 18px;
+       
+  
+}
+
+#two {
+  width: 90px;
+  padding: 10px 40px;
+  border: 1px solid #d4d4d4;
+  border-radius: 18px;
+  margin-top: 10px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+  transform: translateX(250px);
+}
+
+.container {
+  display: flex;
+}
+
+.div1 {
+  width: 200px;
+  border: 2px solid;
+  background-color: antiquewhite;
+  border-radius: 5px;
+  margin: 10px;
+}
+
+.light {
+  border: none;
+  height: 1px;
+  background-color: #ddd;
+ 
+  margin: 0;
+}
